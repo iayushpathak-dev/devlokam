@@ -1,0 +1,35 @@
+{
+  "seo": {
+    "title": "About Devlokam — India's Largest Temple Discovery Portal",
+    "description": "Devlokam is a devotional discovery platform connecting seekers with 5,000+ temples, sacred sites, and pilgrimage routes across Bharat."
+  },
+  "eyebrow": "About Us",
+  "heading": "A digital sanctuary for Bharat's living temple heritage",
+  "intro": "Devlokam (देवलोकम्) is a free, community-driven portal that helps devotees, travellers and researchers discover, understand and visit India's sacred geography.",
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "Who we are",
+      "paragraphs": [
+        "We are a small team of devotees, designers and engineers based across Bharat. Devlokam began as a weekend project to map the 12 Jyotirlingas and has grown into a curated reference for thousands of temples — from the snow-clad shrines of the Himalayas to the gopurams of the Tamil south."
+      ]
+    },
+    {
+      "type": "list",
+      "heading": "What you'll find here",
+      "items": [
+        "Detailed guides on individual temples — history, deities, timings and travel notes.",
+        "Pilgrimage circuits like Char Dham, Jyotirlinga Yatra and the Shakti Peeths.",
+        "Regional indexes for temples in Tamil Nadu, Kerala, Karnataka, UP, Gujarat and beyond.",
+        "A growing library of festival calendars and darshan tips contributed by visitors."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "How we work",
+      "paragraphs": [
+        "Every entry is researched from public sources, temple trusts and on-ground photographs shared by our contributors. We do not accept paid placements and we keep the platform free for all users."
+      ]
+    }
+  ]
+}

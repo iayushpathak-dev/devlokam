@@ -1,0 +1,124 @@
+{
+  "name": "Devlokam",
+  "nameDevanagari": "देवलोकम्",
+  "tagline": "Temple Portal",
+  "logoSymbol": "ॐ",
+  "url": "https://devlokam-divine-discovery.lovable.app",
+  "seo": {
+    "title": "Devlokam — Discover 5,000+ Temples Across India",
+    "description": "Devlokam is India's largest temple discovery portal. Explore Jyotirlingas, Char Dham, Shakti Peeths, festivals & pilgrimage routes."
+  },
+  "nav": {
+    "links": [
+      { "label": "Temples", "href": "/#popular" },
+      { "label": "States", "href": "/#states" },
+      { "label": "Pilgrimages", "href": "/#routes" },
+      { "label": "Festivals", "href": "/#festivals" },
+      { "label": "Guides", "href": "/#guides" }
+    ],
+    "cta": { "label": "Plan Yatra", "href": "/plan-yatra" }
+  },
+  "footer": {
+    "description": "India's largest spiritual discovery portal — connecting devotees with 5,000+ temples, sacred sites and pilgrimage routes across Bharat.",
+    "socials": [
+      { "label": "Instagram", "icon": "Instagram", "href": "#" },
+      { "label": "YouTube", "icon": "Youtube", "href": "#" },
+      { "label": "X", "icon": "Twitter", "href": "#" },
+      { "label": "Facebook", "icon": "Facebook", "href": "#" }
+    ],
+    "columns": [
+      {
+        "title": "Explore",
+        "links": [
+          { "label": "All Temples", "href": "/search" },
+          { "label": "Jyotirlingas", "href": "/jyotirlinga" },
+          { "label": "Char Dham", "href": "/char-dham" },
+          { "label": "Shakti Peeths", "href": "/shakti-peeth" },
+          { "label": "Temple Map", "href": "/search" },
+          { "label": "Festivals", "href": "/search" }
+        ]
+      },
+      {
+        "title": "By Region",
+        "links": [
+          { "label": "Tamil Nadu Temples", "href": "/search?state=Tamil%20Nadu" },
+          { "label": "UP Temples", "href": "/search?state=Uttar%20Pradesh" },
+          { "label": "Kerala Temples", "href": "/search?state=Kerala" },
+          { "label": "Karnataka Temples", "href": "/search?state=Karnataka" },
+          { "label": "Gujarat Temples", "href": "/search?state=Gujarat" },
+          { "label": "Uttarakhand Temples", "href": "/search?state=Uttarakhand" }
+        ]
+      },
+      {
+        "title": "Pilgrimage",
+        "links": [
+          { "label": "Char Dham Yatra", "href": "/char-dham" },
+          { "label": "Jyotirlinga Yatra", "href": "/jyotirlinga" },
+          { "label": "Shakti Peeth Tour", "href": "/shakti-peeth" },
+          { "label": "Vaishno Devi Guide", "href": "/temple/vaishno-devi" },
+          { "label": "Amarnath Yatra", "href": "/search?q=Amarnath" },
+          { "label": "Kumbh Mela", "href": "/search?q=Kumbh" }
+        ]
+      },
+      {
+        "title": "Devlokam",
+        "links": [
+          { "label": "About Us", "href": "/about" },
+          { "label": "Our Mission", "href": "/mission" },
+          { "label": "Contributors", "href": "/contributors" },
+          { "label": "Travel Guides", "href": "/blog" },
+          { "label": "Contact", "href": "/contact" },
+          { "label": "Privacy", "href": "/privacy" }
+        ]
+      }
+    ],
+    "popularSearchesTitle": "Popular Searches",
+    "popularSearches": [
+      "Kashi Vishwanath Temple",
+      "Tirupati Balaji Darshan",
+      "Kedarnath Yatra",
+      "Vaishno Devi Helicopter",
+      "Somnath Temple Timings",
+      "Meenakshi Temple Madurai",
+      "Jagannath Puri Rath Yatra",
+      "Amarnath Yatra Registration",
+      "Mahakaleshwar Bhasma Aarti",
+      "12 Jyotirlingas List",
+      "51 Shakti Peeths",
+      "Char Dham Yatra Cost",
+      "Famous Temples in India",
+      "Ancient Temples of South India",
+      "Hindu Festivals 2026",
+      "Maha Shivratri Dates"
+    ],
+    "copyright": "© 2026 Devlokam. All rights reserved. Made with devotion in Bharat 🇮🇳",
+    "legalLinks": [
+      { "label": "Privacy", "href": "/privacy" },
+      { "label": "Contact", "href": "/contact" },
+      { "label": "Blog", "href": "/blog" },
+      { "label": "About", "href": "/about" }
+    ]
+  },
+  "states": [
+    "Uttar Pradesh",
+    "Tamil Nadu",
+    "Karnataka",
+    "Kerala",
+    "Maharashtra",
+    "Gujarat",
+    "Rajasthan",
+    "Madhya Pradesh",
+    "Andhra Pradesh",
+    "Telangana",
+    "Odisha",
+    "West Bengal",
+    "Bihar",
+    "Jharkhand",
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Punjab",
+    "Haryana",
+    "Assam",
+    "Jammu & Kashmir"
+  ]
+}

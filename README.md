@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Devlokam
 
-## Getting Started
-
-First, run the development server:
+India's temple discovery portal, built with Next.js 16 (App Router) and Tailwind CSS v4.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build   # production build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Content is JSON-driven
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+All text, links, images and page structure live in `src/content/`. Most changes need no code.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| What you want to change | File |
+|---|---|
+| Brand, nav links, footer, popular searches, states list | `src/content/site.json` |
+| Home page sections (order, text, cards) | `src/content/home.json` |
+| Temples (all detail fields) | `src/content/temples.json` |
+| Jyotirlinga / Char Dham / Shakti Peeth guides | `src/content/pilgrimages.json` |
+| Blog posts | `src/content/blog.json` |
+| About, Mission, Contributors, Contact, Privacy | `src/content/pages/<name>.json` |
+| Temple page section order and labels | `src/content/pages/temple.json` |
+| Search, blog, planner, guide and 404 labels | `src/content/pages/*.json` |
 
-## Learn More
+Images go in `public/images/` and are referenced as `/images/...` in JSON.
 
-To learn more about Next.js, take a look at the following resources:
+### Common tasks
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Add a temple:** add an object to `temples.json` with a unique `id`. Its page appears at `/temple/<id>`. Add the `id` to `templeIds` in the `popularTemples` section of `home.json` to show it on the home page.
+- **Reorder or hide a home section:** move or delete its object in the `sections` array of `home.json`. Section `type`s: `hero`, `categories`, `map`, `popularTemples`, `states`, `festivals`, `routes`, `guides`, `gallery`, `trust`.
+- **Info page content:** each page has a `blocks` array. Block `type`s: `text`, `list`, `cards`, `groups`, `contactInfo`, `contactForm`, `note`. A paragraph can be a string or a list of segments, e.g. `[{ "text": "See our " }, { "text": "contact page", "href": "/contact" }]`.
+- **Icons in JSON** use lucide icon names (e.g. `"MapPin"`). A new name must first be added to `src/components/ui/Icon.js`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Code layout
 
-## Deploy on Vercel
+- `src/lib/content.js`: the only place that imports JSON; pages read content through its helpers.
+- `src/components/`: `layout/` (navbar, footer), `home/` (one file per home section), `temple/`, `pilgrimage/`, `pages/` (info page shell and block renderer), `search/`, `blog/`, `planner/`, `ui/`.
+- `src/app/`: thin route files that load content and render components.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Not connected yet
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+These forms show the UI but have no backend: the AI yatra planner, the newsletter signup, and the contact form (it opens the visitor's email app).

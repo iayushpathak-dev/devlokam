@@ -1,0 +1,27 @@
+{
+  "seo": {
+    "title": "Our Mission — Devlokam",
+    "description": "Our mission is to preserve and share India's temple heritage by making accurate, accessible information available to every devotee and traveller."
+  },
+  "eyebrow": "Our Mission",
+  "heading": "Preserve. Document. Share.",
+  "intro": "We believe Bharat's temples are not monuments — they are living centres of culture, art and devotion. Our mission is to keep that living tradition discoverable for the next generation.",
+  "blocks": [
+    {
+      "type": "cards",
+      "heading": "Three pillars",
+      "items": [
+        { "title": "Preserve", "text": "Record stories, iconography and rituals before they are lost to time." },
+        { "title": "Document", "text": "Maintain accurate temple data — timings, festivals, routes and trustworthy travel notes." },
+        { "title": "Share", "text": "Make every page free, fast and accessible — in every device, in every corner of Bharat." }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Our promise",
+      "paragraphs": [
+        "No paywalls. No sponsored temple rankings. No ads that disrespect the subject. The portal exists in service of devotees and the sacred geography of Bharat."
+      ]
+    }
+  ]
+}

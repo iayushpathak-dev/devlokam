@@ -1,4 +1,5 @@
-// Central route map — use these instead of hard-coded strings in nav, footer and links.
+// Central route map — use these instead of hard-coded strings in code.
+// (Links that editors manage live in the JSON content files.)
 export const ROUTES = {
   home: "/",
   planYatra: "/plan-yatra",
@@ -13,25 +14,5 @@ export const ROUTES = {
   contact: "/contact",
   privacy: "/privacy",
   blog: "/blog",
+  blogPost: (slug) => `/blog/${slug}`,
 };
-
-// Section anchors on the home page used by the top nav.
-export const HOME_SECTIONS = {
-  popular: "popular",
-  states: "states",
-  routes: "routes",
-  festivals: "festivals",
-  guides: "guides",
-  map: "map",
-};
-
-// Temple detail slugs (content will move to a data layer later).
-export const TEMPLE_SLUGS = [
-  "kashi-vishwanath",
-  "tirupati-balaji",
-  "kedarnath",
-  "meenakshi",
-  "jagannath-puri",
-  "somnath",
-  "vaishno-devi",
-];

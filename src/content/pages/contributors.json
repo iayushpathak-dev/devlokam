@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "Contributors — Devlokam",
+    "description": "Devlokam is built by a community of devotees, photographers, researchers and engineers. Meet the people making it possible."
+  },
+  "eyebrow": "Contributors",
+  "heading": "Built by devotees, for devotees",
+  "intro": "Devlokam is a community effort. Every page you read carries the work of researchers, photographers, translators and volunteers from across Bharat.",
+  "blocks": [
+    {
+      "type": "groups",
+      "heading": "Core groups",
+      "items": [
+        { "name": "Editorial Team", "role": "Research & writing", "region": "Pan-India" },
+        { "name": "Field Photographers", "role": "On-ground temple photography", "region": "South & West India" },
+        { "name": "Local Guides", "role": "Darshan & festival notes", "region": "Uttarakhand, UP, TN" },
+        { "name": "Translators", "role": "Sanskrit & regional language sources", "region": "Bharat" },
+        { "name": "Engineering Volunteers", "role": "Platform, search & maps", "region": "Remote" }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Become a contributor",
+      "paragraphs": [
+        [
+          { "text": "If you have temple photographs, oral histories, festival calendars, or translation skills you'd like to share — we'd love to hear from you. Reach out via our " },
+          { "text": "contact page", "href": "/contact" },
+          { "text": "." }
+        ]
+      ]
+    }
+  ]
+}

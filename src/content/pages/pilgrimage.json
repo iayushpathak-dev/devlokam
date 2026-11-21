@@ -1,0 +1,8 @@
+{
+  "backLabel": "Back to home",
+  "sitesTitle": "Sacred Sites",
+  "featuredTitle": "Featured Temples",
+  "faqTitle": "Frequently Asked Questions",
+  "exploreTitle": "Explore more temples",
+  "browseAll": { "label": "Browse all temples →", "href": "/search" }
+}

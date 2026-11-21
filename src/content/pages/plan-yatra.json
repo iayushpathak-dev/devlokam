@@ -1,0 +1,25 @@
+{
+  "seo": {
+    "title": "AI Yatra Planner | Devlokam",
+    "description": "Get a free day-by-day temple pilgrimage itinerary with real darshan timings, road distances and route maps from Devlokam's AI-powered yatra planner."
+  },
+  "eyebrow": "AI-powered",
+  "heading": "Plan your yatra",
+  "intro": "Tell us where you start and how many days you have, and get a day-by-day temple itinerary with real darshan timings, road distances and a map for each day.",
+  "form": {
+    "fields": [
+      { "name": "startCity", "label": "Starting city", "type": "text", "placeholder": "e.g. Delhi", "maxLength": 80, "required": true },
+      { "name": "days", "label": "Number of days", "type": "number", "min": 1, "max": 14, "defaultValue": "4", "required": true },
+      { "name": "month", "label": "Travel month (optional)", "type": "text", "placeholder": "e.g. November", "maxLength": 30 },
+      { "name": "interests", "label": "Interests (optional)", "type": "text", "placeholder": "e.g. Jyotirlingas, Shiva temples", "maxLength": 300 }
+    ],
+    "submitLabel": "Create my plan",
+    "validationError": "Please enter a start city and between 1 and 14 days.",
+    "pendingMessage": "The AI planner is being set up and will be available soon. Meanwhile, explore our pilgrimage guides:"
+  },
+  "suggestions": [
+    { "label": "Jyotirlinga Yatra", "href": "/jyotirlinga" },
+    { "label": "Char Dham Yatra", "href": "/char-dham" },
+    { "label": "Shakti Peeth Tour", "href": "/shakti-peeth" }
+  ]
+}

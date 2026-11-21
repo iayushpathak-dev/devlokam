@@ -1,12 +1,7 @@
-export const metadata = {
-  title: "Contributors | Devlokam",
-  description: "The devotees, designers and engineers behind Devlokam.",
-};
+import InfoPage, { infoPageMetadata } from "@/components/pages/InfoPage";
+
+export const metadata = infoPageMetadata("contributors");
 
 export default function ContributorsPage() {
-  return (
-    <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-16">
-      <h1 className="text-3xl font-semibold">Contributors</h1>
-    </main>
-  );
+  return <InfoPage pageKey="contributors" />;
 }

@@ -1,0 +1,53 @@
+{
+  "seo": {
+    "title": "Privacy Policy — Devlokam",
+    "description": "Devlokam's privacy policy explains what limited data we collect, how we use it, and the rights you have as a visitor to the portal."
+  },
+  "eyebrow": "Legal",
+  "heading": "Privacy Policy",
+  "intro": "We respect your privacy. Devlokam is a free reference portal and we collect only the minimum information needed to operate the site.",
+  "blocks": [
+    { "type": "note", "text": "Last updated: 28 May 2026" },
+    {
+      "type": "list",
+      "heading": "1. Information we collect",
+      "items": [
+        { "label": "Usage data:", "text": "anonymous analytics such as pages visited, device type and approximate region, used to improve content." },
+        { "label": "Contact data:", "text": "if you write to us via the contact form or email, we store your message and email address only to reply." },
+        { "label": "Newsletter data:", "text": "if you subscribe, we store your email address and signup consent to manage your subscription to temple guides and pilgrimage articles." },
+        { "label": "Account data:", "text": "if you sign in to contribute, we store your email and any profile details you provide." }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "2. How we use information",
+      "paragraphs": ["We use the information to operate the portal, respond to your messages, prevent abuse, and understand which content is useful. We do not sell personal data to third parties."]
+    },
+    {
+      "type": "text",
+      "heading": "3. Cookies",
+      "paragraphs": ["We use a small number of cookies for essential functionality and anonymised analytics. You can disable cookies in your browser at any time — the site will continue to work."]
+    },
+    {
+      "type": "text",
+      "heading": "4. Third-party services",
+      "paragraphs": ["Our backend, authentication and analytics run on trusted infrastructure providers who process data on our behalf under their own privacy commitments."]
+    },
+    {
+      "type": "text",
+      "heading": "5. Your rights",
+      "paragraphs": [
+        [
+          { "text": "You may request a copy of, correction to, or deletion of your personal data at any time by emailing " },
+          { "text": "hello@devlokam.in", "href": "mailto:hello@devlokam.in" },
+          { "text": "." }
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "6. Changes",
+      "paragraphs": ["We may update this policy from time to time. Material changes will be reflected on this page with a new \"last updated\" date."]
+    }
+  ]
+}

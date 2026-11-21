@@ -1,0 +1,31 @@
+{
+  "seo": {
+    "title": "Contact Devlokam — Reach the Temple Portal Team",
+    "description": "Get in touch with Devlokam for corrections, contributions, partnerships or feedback about temple listings."
+  },
+  "eyebrow": "Contact",
+  "heading": "We'd love to hear from you",
+  "intro": "Whether you've spotted a correction, want to contribute photographs, or have a question about a temple — reach out and our team will get back to you.",
+  "blocks": [
+    {
+      "type": "contactInfo",
+      "items": [
+        { "icon": "Mail", "title": "Email", "value": "hello@devlokam.in", "href": "mailto:hello@devlokam.in" },
+        { "icon": "Newspaper", "title": "Editorial", "value": "editors@devlokam.in", "href": "mailto:editors@devlokam.in" },
+        { "icon": "MapPin", "title": "Based in", "value": "Bharat — remote first" }
+      ]
+    },
+    {
+      "type": "contactForm",
+      "heading": "Send a message",
+      "mailto": "hello@devlokam.in",
+      "subject": "Message from Devlokam website",
+      "fields": [
+        { "name": "name", "label": "Name", "type": "text", "required": true },
+        { "name": "email", "label": "Email", "type": "email", "required": true },
+        { "name": "message", "label": "Message", "type": "textarea", "required": true, "fullWidth": true }
+      ],
+      "submitLabel": "Send message"
+    }
+  ]
+}

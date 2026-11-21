@@ -1,0 +1,26 @@
+{
+  "seo": {
+    "title": "Temple & Pilgrimage Blog | Devlokam",
+    "description": "Yatra guides, temple etiquette and festival tips for planning meaningful visits to India's sacred temples."
+  },
+  "eyebrow": "Devlokam Blog",
+  "heading": "Guides for every yatra",
+  "intro": "Practical articles to help you plan pilgrimages, visit temples respectfully and enjoy the festivals.",
+  "readSuffix": "min read",
+  "article": {
+    "exploreHeading": "Explore on Devlokam",
+    "moreLabel": "More articles"
+  },
+  "newsletter": {
+    "eyebrow": "Devlokam Newsletter",
+    "heading": "Your next sacred journey starts here",
+    "text": "Subscribe for new temple guides and pilgrimage articles.",
+    "emailLabel": "Email address",
+    "placeholder": "you@example.com",
+    "submitLabel": "Subscribe",
+    "consent": "I agree to receive temple guides and pilgrimage articles by email.",
+    "privacyLabel": "Privacy Policy",
+    "privacyHref": "/privacy",
+    "pendingMessage": "Thank you! Newsletter signup is coming soon."
+  }
+}

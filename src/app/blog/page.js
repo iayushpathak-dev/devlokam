@@ -1,12 +1,25 @@
+import PageShell from "@/components/pages/PageShell";
+import BlogCard from "@/components/blog/BlogCard";
+import Newsletter from "@/components/blog/Newsletter";
+import { getBlogPage, getBlogPosts } from "@/lib/content";
+
+const page = getBlogPage();
+
 export const metadata = {
-  title: "Blog | Devlokam",
-  description: "Stories, guides and updates from Devlokam.",
+  title: page.seo.title,
+  description: page.seo.description,
+  alternates: { canonical: "/blog" },
 };
 
 export default function BlogPage() {
   return (
-    <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-16">
-      <h1 className="text-3xl font-semibold">Blog</h1>
-    </main>
+    <PageShell eyebrow={page.eyebrow} heading={page.heading} intro={page.intro}>
+      <div className="grid gap-6 md:grid-cols-2">
+        {getBlogPosts().map((post) => (
+          <BlogCard key={post.slug} post={post} readSuffix={page.readSuffix} />
+        ))}
+      </div>
+      <Newsletter config={page.newsletter} />
+    </PageShell>
   );
 }

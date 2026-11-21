@@ -1,0 +1,150 @@
+{
+  "sections": [
+    {
+      "type": "hero",
+      "image": { "src": "/images/hero-temple.jpg", "alt": "Ancient Indian Hindu temple at sunrise" },
+      "eyebrow": "India's Largest Temple Portal",
+      "title": "Discover Temples",
+      "titleHighlight": "Across India",
+      "subtitle": "Explore 5,000+ sacred shrines, jyotirlingas, shakti peeths and pilgrimage routes — all in one spiritual portal.",
+      "trendingLabel": "Trending:",
+      "trending": [
+        { "label": "Jyotirlinga", "href": "/jyotirlinga" },
+        { "label": "Char Dham", "href": "/char-dham" },
+        { "label": "Shakti Peeth", "href": "/shakti-peeth" },
+        { "label": "Tirupati", "href": "/search?q=Tirupati" },
+        { "label": "Varanasi", "href": "/search?q=Varanasi" }
+      ],
+      "stats": [
+        { "value": "5,000+", "label": "Temples" },
+        { "value": "12", "label": "Jyotirlingas" },
+        { "value": "51", "label": "Shakti Peeths" },
+        { "value": "28", "label": "States" }
+      ]
+    },
+    {
+      "type": "categories",
+      "eyebrow": "Browse by Category",
+      "title": "Sacred Sanctuaries",
+      "subtitle": "Find temples organized by deity, tradition and pilgrimage circuit.",
+      "items": [
+        { "name": "Shiva Temples", "icon": "🕉", "count": "1,200+", "color": "from-orange-500/20 to-red-500/10", "href": "/search?q=Shiva" },
+        { "name": "Vishnu Temples", "icon": "🪷", "count": "950+", "color": "from-amber-500/20 to-yellow-500/10", "href": "/search?q=Vishnu" },
+        { "name": "Shakti Peeth", "icon": "🔱", "count": "51", "color": "from-rose-500/20 to-pink-500/10", "href": "/shakti-peeth" },
+        { "name": "Jyotirlinga", "icon": "✨", "count": "12", "color": "from-yellow-500/20 to-orange-400/10", "href": "/jyotirlinga" },
+        { "name": "Char Dham", "icon": "🏔", "count": "4", "color": "from-sky-500/15 to-cyan-500/10", "href": "/char-dham" },
+        { "name": "Famous Temples", "icon": "🛕", "count": "300+", "color": "from-emerald-500/15 to-amber-500/10", "href": "/search?q=Famous" }
+      ]
+    },
+    {
+      "type": "map",
+      "id": "map",
+      "eyebrow": "Interactive Map",
+      "title": "India's Sacred",
+      "titleLine2": "Geography, Mapped.",
+      "subtitle": "Explore over 5,000 temples plotted across all 28 states. Filter by deity, tradition, or pilgrimage circuit.",
+      "stats": [
+        { "value": "28", "label": "States" },
+        { "value": "500+", "label": "Cities" },
+        { "value": "5K+", "label": "Markers" }
+      ],
+      "cta": { "label": "Open Full Map", "href": "/search" },
+      "image": { "src": "/images/india-temple-map.jpg", "alt": "India temple map" },
+      "badgeTop": "12 Jyotirlingas",
+      "badgeBottom": "Live discovery"
+    },
+    {
+      "type": "popularTemples",
+      "id": "popular",
+      "eyebrow": "Most Visited",
+      "title": "Popular Temples",
+      "viewAll": { "label": "View all temples", "href": "/search" },
+      "templeIds": [
+        "kashi-vishwanath",
+        "tirupati-balaji",
+        "kedarnath",
+        "meenakshi",
+        "jagannath-puri",
+        "somnath",
+        "vaishno-devi"
+      ]
+    },
+    {
+      "type": "states",
+      "id": "states",
+      "eyebrow": "Browse by Region",
+      "title": "Temples by State",
+      "subtitle": "Discover sacred shrines across all 28 states of India."
+    },
+    {
+      "type": "festivals",
+      "id": "festivals",
+      "eyebrow": "Sacred Calendar",
+      "title": "Festival Highlights",
+      "items": [
+        { "name": "Maha Shivratri", "date": "Feb / Mar", "desc": "The great night of Lord Shiva, celebrated at Jyotirlinga temples nationwide.", "image": "/images/festivals/shivratri.jpg", "href": "/jyotirlinga" },
+        { "name": "Navratri", "date": "Sep / Oct", "desc": "Nine sacred nights honouring Goddess Durga across Shakti Peeths.", "image": "/images/festivals/navratri.jpg", "href": "/shakti-peeth" },
+        { "name": "Ram Navami", "date": "March / April", "desc": "Birth of Lord Ram celebrated at Ayodhya, Rameshwaram and Ram temples.", "image": "/images/festivals/ramnavami.jpg", "href": "/search?q=Ram" }
+      ]
+    },
+    {
+      "type": "routes",
+      "id": "routes",
+      "eyebrow": "Sacred Journeys",
+      "title": "Pilgrimage Routes",
+      "subtitle": "Carefully crafted yatra circuits with itineraries, distances and travel guides.",
+      "linkLabel": "View itinerary",
+      "items": [
+        {
+          "name": "Char Dham Yatra",
+          "icon": "Mountain",
+          "desc": "Pilgrimage to Yamunotri, Gangotri, Kedarnath and Badrinath in the Himalayas.",
+          "stops": ["Yamunotri", "Gangotri", "Kedarnath", "Badrinath"],
+          "image": "/images/temples/kedarnath.jpg",
+          "duration": "10–12 days",
+          "href": "/char-dham"
+        },
+        {
+          "name": "Jyotirlinga Yatra",
+          "icon": "Flame",
+          "desc": "The 12 sacred shrines of Lord Shiva spanning the length and breadth of Bharat.",
+          "stops": ["Somnath", "Mallikarjuna", "Mahakaleshwar", "Omkareshwar", "+8 more"],
+          "image": "/images/temples/somnath.jpg",
+          "duration": "20–25 days",
+          "href": "/jyotirlinga"
+        }
+      ]
+    },
+    {
+      "type": "guides",
+      "id": "guides",
+      "eyebrow": "Travel & Wisdom",
+      "title": "Temple Guides",
+      "viewAll": { "label": "Browse all guides", "href": "/blog" },
+      "items": [
+        { "title": "First-Timer's Guide to Kashi Vishwanath Darshan", "category": "Temple Guide", "read": "8 min", "image": "/images/temples/kashi.jpg", "href": "/temple/kashi-vishwanath" },
+        { "title": "Vaishno Devi Trek: Complete Yatra Handbook", "category": "Pilgrimage", "read": "12 min", "image": "/images/temples/vaishnodevi.jpg", "href": "/temple/vaishno-devi" },
+        { "title": "Top 10 Temples in Tamil Nadu You Must Visit", "category": "Travel", "read": "6 min", "image": "/images/temples/meenakshi.jpg", "href": "/search?state=Tamil%20Nadu" }
+      ]
+    },
+    {
+      "type": "gallery",
+      "eyebrow": "Photo Stories",
+      "title": "Through the Lens",
+      "subtitle": "A glimpse of India's most beautiful temples."
+    },
+    {
+      "type": "trust",
+      "symbol": "ॐ",
+      "eyebrow": "Why Devlokam",
+      "title": "India's Trusted Temple Discovery Portal",
+      "subtitle": "Devlokam is a digital sanctuary where every temple, festival and pilgrimage of Bharat finds its place. Our mission is to preserve and share the living heritage of India's sacred geography.",
+      "items": [
+        { "icon": "BookOpen", "title": "Verified Information", "desc": "Temple histories, timings and rituals — researched and verified by scholars." },
+        { "icon": "Earth", "title": "Pan-India Coverage", "desc": "5,000+ shrines across 28 states, including remote and lesser-known temples." },
+        { "icon": "ShieldCheck", "title": "Free & Ad-light", "desc": "Built for devotees, not algorithms. Clean, fast, no clutter." },
+        { "icon": "Users", "title": "Community Driven", "desc": "Stories, photos and travel tips shared by a community of pilgrims." }
+      ]
+    }
+  ]
+}
