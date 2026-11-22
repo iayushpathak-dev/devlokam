@@ -1,0 +1,33 @@
+[
+  {
+    "name": "Maha Shivratri",
+    "slug": "maha-shivratri",
+    "month": "Feb / Mar",
+    "description": "The great night of Lord Shiva, celebrated at Jyotirlinga temples nationwide.",
+    "image": "/images/festivals/shivratri.jpg",
+    "temples": [
+      "Kashi Vishwanath",
+      "Somnath Temple",
+      "Kedarnath Dham"
+    ]
+  },
+  {
+    "name": "Navratri",
+    "slug": "navratri",
+    "month": "Sep / Oct",
+    "description": "Nine sacred nights honouring Goddess Durga across Shakti Peeths.",
+    "image": "/images/festivals/navratri.jpg",
+    "temples": [
+      "Vaishno Devi",
+      "Meenakshi Amman"
+    ]
+  },
+  {
+    "name": "Ram Navami",
+    "slug": "ram-navami",
+    "month": "March / April",
+    "description": "Birth of Lord Ram celebrated at Ayodhya, Rameshwaram and Ram temples.",
+    "image": "/images/festivals/ramnavami.jpg",
+    "temples": []
+  }
+]

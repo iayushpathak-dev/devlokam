@@ -1,0 +1,94 @@
+{
+  "backLabel": "Back",
+  "breadcrumb": { "label": "Breadcrumb", "home": "Home", "temples": "Temples" },
+  "meta": {
+    "title": "{name} Temple, {city} | Devlokam",
+    "description": "{name}, a sacred {tag} shrine of {deity} in {city}, {state}. {significance}",
+    "descriptionShort": "Visit {name} in {city}, {state} — a revered {tag} temple of {deity}."
+  },
+  "directionsAria": "Get directions to {name}",
+  "mainSections": [
+    { "type": "paragraph", "field": "significance", "title": "Significance", "empty": "Significance details coming soon." },
+    { "type": "quote", "field": "legend", "title": "Legend & Mythology", "empty": "The mythology behind this temple will be added soon." },
+    { "type": "paragraph", "field": "history", "title": "History", "empty": "History details coming soon." },
+    { "type": "paragraph", "field": "architecture", "title": "Architecture", "empty": "Architecture details coming soon." },
+    { "type": "chips", "field": "festivals", "title": "Major Festivals", "icon": "Calendar", "empty": "Festivals will be listed here." },
+    { "type": "checklist", "field": "rituals", "title": "Rituals & Sevas", "empty": "Ritual and seva details will be listed here soon." },
+    {
+      "type": "howToReach",
+      "title": "How to Reach",
+      "empty": "Travel guidance coming soon.",
+      "stats": [
+        { "field": "nearestAirport", "label": "Nearest Airport", "icon": "Plane" },
+        { "field": "nearestRailway", "label": "Nearest Railway", "icon": "TramFront" }
+      ]
+    },
+    { "type": "doDont", "title": "Do's & Don'ts", "dosLabel": "Do's", "dontsLabel": "Don'ts", "empty": "Guidance not yet added." },
+    {
+      "type": "weather",
+      "title": "Weather & Climate",
+      "empty": "Climate data coming soon.",
+      "seasons": [
+        { "key": "summer", "label": "Summer" },
+        { "key": "monsoon", "label": "Monsoon" },
+        { "key": "winter", "label": "Winter" }
+      ]
+    },
+    { "type": "places", "field": "nearbyAttractions", "title": "Nearby Attractions", "icon": "Compass", "empty": "Nearby attractions will be listed here soon." },
+    { "type": "stays", "field": "accommodation", "title": "Where to Stay", "empty": "Accommodation options will be listed here soon." },
+    { "type": "chips", "field": "localCuisine", "title": "Local Cuisine to Try", "icon": "UtensilsCrossed", "empty": "Local dishes coming soon." },
+    {
+      "type": "infoGrid",
+      "title": "Visitor Information",
+      "empty": "Information coming soon.",
+      "items": [
+        { "field": "photographyPolicy", "label": "Photography", "icon": "Camera" },
+        { "field": "accessibility", "label": "Accessibility", "icon": "Accessibility" },
+        { "field": "parking", "label": "Parking", "icon": "Car" },
+        { "field": "prasadInfo", "label": "Prasad", "icon": "Gift" }
+      ]
+    },
+    { "type": "mantras", "field": "mantras", "title": "Sacred Mantras & Chants", "empty": "Sacred mantras and chants will be added soon." },
+    { "type": "itinerary", "field": "suggestedItinerary", "title": "Suggested Day Itinerary", "empty": "A suggested hour-by-hour visit plan will be published soon." },
+    { "type": "sevas", "field": "specialDarshan", "title": "Special Darshan & Sevas", "empty": "Special darshan and seva details will be added soon." },
+    { "type": "places", "field": "nearbyTemples", "title": "Nearby Temples", "icon": "Church", "empty": "Nearby temples will be listed here soon." },
+    {
+      "type": "adminDonation",
+      "title": "Temple Administration & Donations",
+      "administrationLabel": "Administration",
+      "administrationEmpty": "Administration details coming soon.",
+      "donationLabel": "Donations & Seva",
+      "donationEmpty": "Donation and seva details coming soon."
+    },
+    { "type": "contacts", "field": "emergencyContacts", "title": "Emergency & Helpline Contacts", "empty": "Emergency contacts will be listed here soon." },
+    { "type": "faqs", "field": "faqs", "title": "Frequently Asked Questions", "empty": "No FAQs added yet for this temple." }
+  ],
+  "quickInfo": {
+    "title": "Quick Info",
+    "notListed": "Not yet listed",
+    "notAvailable": "Not available",
+    "items": [
+      { "field": "timings.darshan", "label": "Darshan Timings", "icon": "Clock" },
+      { "field": "entryFee", "label": "Entry Fee", "icon": "Sparkles" },
+      { "field": "dressCode", "label": "Dress Code", "icon": "CircleCheck" },
+      { "field": "bestTimeToVisit", "label": "Best Time", "icon": "Calendar" },
+      { "field": "address", "label": "Address", "icon": "MapPin" },
+      { "field": "contact.phone", "label": "Phone", "icon": "Phone" },
+      { "field": "contact.website", "label": "Website", "icon": "Globe", "link": true },
+      { "field": "estimatedVisitDuration", "label": "Visit Duration", "icon": "Timer" },
+      { "field": "crowdInfo", "label": "Crowd Info", "icon": "Users" },
+      { "field": "languages", "label": "Languages", "icon": "Languages" }
+    ],
+    "directionsLabel": "Get Directions"
+  },
+  "aarti": { "title": "Aarti Schedule", "empty": "Aarti timings will be published soon." },
+  "facilities": { "title": "Facilities", "empty": "Facilities will be listed here." },
+  "related": {
+    "title": "Related Temples",
+    "subtitle": "Other {tag} shrines and nearby temples in {state} you may want to explore.",
+    "browseAll": "Browse all temples",
+    "sameTag": "Also a {tag}",
+    "sameDeity": "Also dedicated to {deity}",
+    "sameState": "Nearby in {state}"
+  }
+}

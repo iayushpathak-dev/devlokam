@@ -1,0 +1,11 @@
+{
+  "language": {
+    "selectLabel": "ভাষা নির্বাচন করুন"
+  },
+  "categories": {
+    "countSuffix": "মন্দির"
+  },
+  "templeCard": {
+    "explore": "দেখুন"
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Uttar Pradesh",
+    "slug": "uttar-pradesh"
+  },
+  {
+    "name": "Tamil Nadu",
+    "slug": "tamil-nadu"
+  },
+  {
+    "name": "Karnataka",
+    "slug": "karnataka"
+  },
+  {
+    "name": "Kerala",
+    "slug": "kerala"
+  },
+  {
+    "name": "Maharashtra",
+    "slug": "maharashtra"
+  },
+  {
+    "name": "Gujarat",
+    "slug": "gujarat"
+  },
+  {
+    "name": "Rajasthan",
+    "slug": "rajasthan"
+  },
+  {
+    "name": "Madhya Pradesh",
+    "slug": "madhya-pradesh"
+  },
+  {
+    "name": "Andhra Pradesh",
+    "slug": "andhra-pradesh"
+  },
+  {
+    "name": "Telangana",
+    "slug": "telangana"
+  },
+  {
+    "name": "Odisha",
+    "slug": "odisha"
+  },
+  {
+    "name": "West Bengal",
+    "slug": "west-bengal"
+  },
+  {
+    "name": "Bihar",
+    "slug": "bihar"
+  },
+  {
+    "name": "Jharkhand",
+    "slug": "jharkhand"
+  },
+  {
+    "name": "Uttarakhand",
+    "slug": "uttarakhand"
+  },
+  {
+    "name": "Himachal Pradesh",
+    "slug": "himachal-pradesh"
+  },
+  {
+    "name": "Punjab",
+    "slug": "punjab"
+  },
+  {
+    "name": "Haryana",
+    "slug": "haryana"
+  },
+  {
+    "name": "Assam",
+    "slug": "assam"
+  },
+  {
+    "name": "Jammu & Kashmir",
+    "slug": "jammu-and-kashmir"
+  }
+]

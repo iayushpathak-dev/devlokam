@@ -1,0 +1,143 @@
+{
+  "meta": { "title": "Dashboard | Devlokam", "loginTitle": "Login | Devlokam Dashboard" },
+  "brand": { "symbol": "🕉", "name": "Devlokam", "subtitle": "Temple Portal Admin", "version": "Devlokam Data Dashboard v1.0" },
+  "nav": [
+    { "label": "Dashboard", "href": "/dashboard", "icon": "LayoutDashboard" },
+    { "label": "Temples", "href": "/dashboard/temples", "icon": "Landmark" },
+    { "label": "States & Cities", "href": "/dashboard/locations", "icon": "MapPin" },
+    { "label": "Festivals", "href": "/dashboard/festivals", "icon": "Sparkles" },
+    { "label": "Routes", "href": "/dashboard/routes", "icon": "Route" },
+    { "label": "Import/Export", "href": "/dashboard/import-export", "icon": "FileSpreadsheet" },
+    { "label": "Site Preview", "href": "/dashboard/preview", "icon": "Eye" }
+  ],
+  "shell": {
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "signedInAs": "Signed in as {user}",
+    "logout": "Log out",
+    "viewSite": "View website",
+    "loading": "Loading…"
+  },
+  "login": {
+    "title": "Devlokam Dashboard",
+    "subtitle": "Sign in to manage the temple data that powers the website.",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Sign in",
+    "submitting": "Signing in…",
+    "invalid": "Wrong username or password.",
+    "notConfigured": "Dashboard login is not set up. Add DASHBOARD_USERS and DASHBOARD_SECRET to .env.local and restart the server.",
+    "backToSite": "← Back to website"
+  },
+  "overview": {
+    "title": "Master Dataset Manager",
+    "subtitle": "Manage the CSV datasets that power every page of the Devlokam portal.",
+    "stats": {
+      "temples": "Temples",
+      "states": "States",
+      "cities": "Cities",
+      "festivals": "Festivals",
+      "routes": "Pilgrimage Routes",
+      "pages": "Est. Site Pages"
+    },
+    "quickActionsTitle": "Quick Actions",
+    "quickActions": [
+      { "label": "Manage Temple Datasets", "href": "/dashboard/temples", "icon": "Landmark" },
+      { "label": "Import/Export CSV Files", "href": "/dashboard/import-export", "icon": "FileSpreadsheet" },
+      { "label": "Preview Live Site", "href": "/dashboard/preview", "icon": "Eye" },
+      { "label": "Manage Festivals", "href": "/dashboard/festivals", "icon": "Sparkles" }
+    ],
+    "routesTitle": "Site Page Routes",
+    "routes": [
+      "/{lang}/temple/{slug}",
+      "/{lang}/search?state={state}",
+      "/{lang}/search?deity={deity}",
+      "/{lang}/search?festival={festival}",
+      "/{lang}/search?route={route}",
+      "/{lang}/jyotirlinga · /char-dham · /shakti-peeth"
+    ],
+    "routesMethod": "GET"
+  },
+  "temples": {
+    "title": "Temple Datasets",
+    "count": "{n} temples in database",
+    "addButton": "Import Temples CSV",
+    "search": "Search temples...",
+    "allCategories": "All Categories",
+    "columns": { "name": "Temple", "deity": "Deity", "category": "Category", "city": "City", "state": "State", "slug": "Slug", "featured": "Home" },
+    "featuredYes": "★",
+    "empty": "No temples match your search.",
+    "limited": "Showing first {shown} of {total} matching temples",
+    "groupsTitle": "Temple Groups",
+    "view": "View"
+  },
+  "locations": {
+    "title": "States & Cities",
+    "count": "{states} states, {cities} cities",
+    "statesTitle": "States & Union Territories",
+    "citiesTitle": "Major Temple Cities",
+    "state": "State",
+    "city": "City",
+    "cities": "Cities",
+    "temples": "Temples",
+    "empty": "No data yet. Import temples, states or cities CSV."
+  },
+  "festivals": {
+    "title": "Festival Datasets",
+    "count": "{n} festivals configured",
+    "month": "Month:",
+    "temples": "Temples:",
+    "slug": "Slug:",
+    "slugPrefix": "/search?festival=",
+    "empty": "No festivals yet. Import a festivals CSV."
+  },
+  "routes": {
+    "title": "Pilgrimage Routes",
+    "count": "{n} sacred routes",
+    "temples": "Temples:",
+    "empty": "No routes yet. Import a routes CSV."
+  },
+  "types": {
+    "temples": "Temples",
+    "cities": "Cities",
+    "states": "States",
+    "deities": "Deities",
+    "festivals": "Festivals",
+    "routes": "Routes"
+  },
+  "importExport": {
+    "title": "Import / Export",
+    "subtitle": "Upload or download CSV datasets. Uploads are merged into /data/*.json, the website's source of truth.",
+    "downloadTitle": "Download Datasets",
+    "records": "({n} records)",
+    "csv": "CSV",
+    "json": "JSON",
+    "sample": "Sample CSV",
+    "importTitle": "Import Dataset",
+    "chooseFile": "Choose File (.csv)",
+    "uploading": "Uploading…",
+    "columns": "Columns",
+    "required": "required",
+    "added": "{n} added",
+    "updated": "{n} updated",
+    "unchanged": "{n} unchanged",
+    "skipped": "{n} skipped",
+    "successPrefix": "{type} imported:",
+    "errorRow": "Row {row}: {message}",
+    "failed": "Upload failed: {message}",
+    "tooLarge": "File is too large (max {mb} MB).",
+    "notCsv": "Please choose a .csv file.",
+    "howTitle": "How uploads work",
+    "howText": "Rows are matched by slug (or by the name when slug is empty). New rows are added, existing rows are updated, and empty cells never erase saved values. Use | between multiple values (images, festivals, aarti times). Set featured to yes to show a temple on the home page. Cities, states and deities are also picked up from the temple rows."
+  },
+  "preview": {
+    "title": "Site Preview",
+    "subtitle": "The live website, rendered from the current data.",
+    "page": "Page",
+    "home": "Home page",
+    "language": "Language",
+    "openNew": "Open in new tab",
+    "frameTitle": "Preview of {name}"
+  },
+  "footer": "Data is stored in /data/*.json. Commit those files to git to keep a history of every upload."
+}

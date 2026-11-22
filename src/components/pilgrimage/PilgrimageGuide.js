@@ -1,28 +1,29 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, MapPin, Sparkles } from "lucide-react";
 import TempleCard from "@/components/temples/TempleCard";
 import Faq from "@/components/ui/Faq";
 import SiteSearchBar from "@/components/search/SiteSearchBar";
 import { getFeaturedTemples, getPilgrimage, getPilgrimagePage } from "@/lib/content";
+import { pageAlternates } from "@/i18n/metadata";
 
-export function pilgrimageMetadata(slug) {
-  const guide = getPilgrimage(slug);
+export async function pilgrimageMetadata(slug) {
+  const guide = await getPilgrimage(slug);
   if (!guide) return {};
   return {
     title: guide.seo.title,
     description: guide.seo.description,
     keywords: guide.seo.keywords,
-    alternates: { canonical: `/${slug}` },
+    alternates: await pageAlternates(`/${slug}`),
   };
 }
 
 // Shared page for /jyotirlinga, /char-dham, /shakti-peeth (data: pilgrimages.json).
-export default function PilgrimageGuide({ slug }) {
-  const guide = getPilgrimage(slug);
+export default async function PilgrimageGuide({ slug }) {
+  const guide = await getPilgrimage(slug);
   if (!guide) notFound();
-  const labels = getPilgrimagePage();
-  const featured = getFeaturedTemples(guide);
+  const labels = await getPilgrimagePage();
+  const featured = await getFeaturedTemples(guide);
 
   return (
     <main className="flex-1">
@@ -32,7 +33,7 @@ export default function PilgrimageGuide({ slug }) {
             href="/"
             className="mb-6 inline-flex items-center gap-1.5 text-sm text-primary-foreground/80 transition-smooth hover:text-primary-foreground"
           >
-            <ArrowLeft className="h-4 w-4" aria-hidden="true" /> {labels.backLabel}
+            <ArrowLeft className="h-4 w-4 rtl:rotate-180" aria-hidden="true" /> {labels.backLabel}
           </Link>
           <p className="mb-4 text-xs font-semibold uppercase tracking-[0.25em] text-primary-foreground/90">
             {guide.hero.eyebrow}

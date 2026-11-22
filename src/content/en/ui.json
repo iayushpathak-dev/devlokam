@@ -1,0 +1,24 @@
+{
+  "language": {
+    "label": "Language",
+    "selectLabel": "Choose language"
+  },
+  "nav": {
+    "mainLabel": "Main",
+    "mobileLabel": "Mobile",
+    "searchLabel": "Search",
+    "menuLabel": "Menu"
+  },
+  "footer": {
+    "socialLabel": "Social media links",
+    "legalLabel": "Legal"
+  },
+  "templeCard": {
+    "explore": "Explore",
+    "ariaLabel": "{name}, {deity} {tag} temple in {city}, {state} — view full details",
+    "imageAlt": "{name} — {deity} temple in {city}, {state}"
+  },
+  "categories": {
+    "countSuffix": "temples"
+  }
+}

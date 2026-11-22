@@ -1,11 +1,11 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import SectionHeader from "@/components/ui/SectionHeader";
 import { getTemples, getTemplesByIds } from "@/lib/content";
 
 // Auto-scrolling photo strip (pure CSS marquee, pauses on hover).
-export default function Gallery({ section }) {
-  const temples = section.templeIds ? getTemplesByIds(section.templeIds) : getTemples();
+export default async function Gallery({ section }) {
+  const temples = section.templeIds ? await getTemplesByIds(section.templeIds) : await getTemples();
   const loop = [...temples, ...temples];
   return (
     <section id={section.id} className="overflow-hidden bg-background py-20">

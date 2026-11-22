@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "uttar-pradesh",
+    "name": "उत्तर प्रदेश"
+  },
+  {
+    "slug": "tamil-nadu",
+    "name": "तमिलनाडु"
+  },
+  {
+    "slug": "karnataka",
+    "name": "कर्नाटक"
+  },
+  {
+    "slug": "kerala",
+    "name": "केरल"
+  },
+  {
+    "slug": "maharashtra",
+    "name": "महाराष्ट्र"
+  },
+  {
+    "slug": "gujarat",
+    "name": "गुजरात"
+  },
+  {
+    "slug": "rajasthan",
+    "name": "राजस्थान"
+  },
+  {
+    "slug": "madhya-pradesh",
+    "name": "मध्य प्रदेश"
+  },
+  {
+    "slug": "andhra-pradesh",
+    "name": "आंध्र प्रदेश"
+  },
+  {
+    "slug": "telangana",
+    "name": "तेलंगाना"
+  },
+  {
+    "slug": "odisha",
+    "name": "ओडिशा"
+  },
+  {
+    "slug": "west-bengal",
+    "name": "पश्चिम बंगाल"
+  },
+  {
+    "slug": "bihar",
+    "name": "बिहार"
+  },
+  {
+    "slug": "jharkhand",
+    "name": "झारखंड"
+  },
+  {
+    "slug": "uttarakhand",
+    "name": "उत्तराखंड"
+  },
+  {
+    "slug": "himachal-pradesh",
+    "name": "हिमाचल प्रदेश"
+  },
+  {
+    "slug": "punjab",
+    "name": "पंजाब"
+  },
+  {
+    "slug": "haryana",
+    "name": "हरियाणा"
+  },
+  {
+    "slug": "assam",
+    "name": "असम"
+  },
+  {
+    "slug": "jammu-and-kashmir",
+    "name": "जम्मू और कश्मीर"
+  }
+]

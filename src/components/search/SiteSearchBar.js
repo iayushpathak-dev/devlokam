@@ -1,17 +1,18 @@
 import SearchBar from "./SearchBar";
-import { getPilgrimages, getSearchPage, getSite, getTemples } from "@/lib/content";
+import { getPilgrimages, getSearchPage, getStates, getTemples } from "@/lib/content";
 
-// Server wrapper: passes only the fields the client search bar needs.
-export default function SiteSearchBar({ variant = "hero" }) {
+// Server wrapper: passes only the (localized) fields the client search bar needs.
+export default async function SiteSearchBar({ variant = "hero" }) {
+  const [temples, guides, states, searchPage] = await Promise.all([
+    getTemples(),
+    getPilgrimages(),
+    getStates(),
+    getSearchPage(),
+  ]);
   const data = {
-    temples: getTemples().map(({ id, name, city, state, deity, tag }) => ({ id, name, city, state, deity, tag })),
-    guides: getPilgrimages().map(({ slug, matchTerms, hero }) => ({
-      slug,
-      matchTerms,
-      title: hero.title,
-      eyebrow: hero.eyebrow,
-    })),
-    states: getSite().states,
+    temples: temples.map(({ id, name, city, state, deity, tag }) => ({ id, name, city, state, deity, tag })),
+    guides: guides.map(({ slug, matchTerms, hero }) => ({ slug, matchTerms, title: hero.title, eyebrow: hero.eyebrow })),
+    states: states.map((s) => s.name),
   };
-  return <SearchBar variant={variant} data={data} labels={getSearchPage().searchBar} />;
+  return <SearchBar variant={variant} data={data} labels={searchPage.searchBar} />;
 }

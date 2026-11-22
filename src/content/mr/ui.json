@@ -1,0 +1,11 @@
+{
+  "language": {
+    "selectLabel": "भाषा निवडा"
+  },
+  "categories": {
+    "countSuffix": "मंदिरे"
+  },
+  "templeCard": {
+    "explore": "पाहा"
+  }
+}

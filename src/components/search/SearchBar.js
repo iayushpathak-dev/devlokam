@@ -1,13 +1,13 @@
 "use client";
 
 import { useEffect, useId, useMemo, useRef, useState } from "react";
-import { useRouter } from "next/navigation";
+import { useParams, useRouter } from "next/navigation";
+import { DEFAULT_LOCALE, localizeHref } from "@/i18n/config";
 import { Landmark, Map, MapPin, Route, Search, Sparkles } from "lucide-react";
 import Button from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
 
 const KIND_ICON = { temple: Landmark, guide: Route, state: Map, deity: Sparkles };
-const KIND_LABEL = { temple: "Temple", guide: "Pilgrimage", state: "State", deity: "Deity" };
 
 // Builds the suggestion index once from the data passed by the server.
 function buildIndex({ temples, guides, states }) {
@@ -55,6 +55,7 @@ function buildIndex({ temples, guides, states }) {
 
 export default function SearchBar({ variant = "hero", data, labels }) {
   const router = useRouter();
+  const lang = useParams()?.lang ?? DEFAULT_LOCALE;
   const [query, setQuery] = useState("");
   const [stateFilter, setStateFilter] = useState("");
   const [open, setOpen] = useState(false);
@@ -88,12 +89,12 @@ export default function SearchBar({ variant = "hero", data, labels }) {
     if (query.trim()) params.set("q", query.trim());
     if (stateFilter.trim()) params.set("state", stateFilter.trim());
     const qs = params.toString();
-    router.push(qs ? `/search?${qs}` : "/search");
+    router.push(localizeHref(qs ? `/search?${qs}` : "/search", lang));
     setOpen(false);
   };
 
   const go = (item) => {
-    router.push(item.href);
+    router.push(localizeHref(item.href, lang));
     setOpen(false);
   };
 
@@ -154,7 +155,7 @@ export default function SearchBar({ variant = "hero", data, labels }) {
               onFocus={() => setOpen(true)}
               onKeyDown={onKeyDown}
               placeholder={labels.statePlaceholder}
-              aria-label="Filter by state"
+              aria-label={labels.stateFilterLabel}
               className="w-full flex-1 bg-transparent text-sm text-foreground outline-none placeholder:text-muted-foreground"
             />
           </div>
@@ -211,7 +212,7 @@ export default function SearchBar({ variant = "hero", data, labels }) {
                         {item.sublabel && <div className="truncate text-xs text-muted-foreground">{item.sublabel}</div>}
                       </div>
                       <span className="shrink-0 text-[10px] uppercase tracking-wider text-muted-foreground">
-                        {KIND_LABEL[item.kind]}
+                        {labels.kinds[item.kind]}
                       </span>
                     </button>
                   </li>

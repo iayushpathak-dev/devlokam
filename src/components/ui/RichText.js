@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 
 // Renders a paragraph from JSON: either a plain string or an array of
 // segments like [{ "text": "..." }, { "text": "link", "href": "/x" }].

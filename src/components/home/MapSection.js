@@ -1,8 +1,10 @@
 import Image from "next/image";
 import { ArrowRight, MapPin } from "lucide-react";
 import Button from "@/components/ui/Button";
+import { resolveStats } from "@/lib/content";
 
-export default function MapSection({ section }) {
+export default async function MapSection({ section }) {
+  const stats = await resolveStats(section.stats);
   return (
     <section id={section.id} className="gradient-deep relative overflow-hidden py-20">
       <div
@@ -23,7 +25,7 @@ export default function MapSection({ section }) {
             </h2>
             <p className="mb-8 max-w-md text-lg leading-relaxed text-primary-foreground/80">{section.subtitle}</p>
             <div className="mb-8 grid max-w-md grid-cols-3 gap-4">
-              {section.stats.map((s) => (
+              {stats.map((s) => (
                 <div key={s.label} className="border-l-2 border-gold pl-3">
                   <div className="font-display text-2xl font-semibold text-gold-light">{s.value}</div>
                   <div className="text-xs uppercase tracking-wider text-primary-foreground/70">{s.label}</div>
@@ -31,7 +33,7 @@ export default function MapSection({ section }) {
               ))}
             </div>
             <Button href={section.cta.href} variant="gold" size="lg">
-              {section.cta.label} <ArrowRight className="ml-2 h-4 w-4" />
+              {section.cta.label} <ArrowRight className="ms-2 h-4 w-4 rtl:rotate-180" />
             </Button>
           </div>
 

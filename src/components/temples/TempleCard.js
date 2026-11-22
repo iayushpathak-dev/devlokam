@@ -1,28 +1,31 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { ArrowRight, MapPin } from "lucide-react";
 import { ROUTES } from "@/lib/routes";
+import { getUi } from "@/lib/content";
+import { format } from "@/lib/merge";
 
 // badge: text shown on the image (defaults to the temple tag).
 // showExplore: footer row with deity + "Explore" (home style) vs deity only.
-export default function TempleCard({ temple, badge, showExplore = true, compact = false }) {
-  const label = badge ?? temple.tag;
+export default async function TempleCard({ temple, badge, showExplore = true, compact = false }) {
+  const labels = (await getUi()).templeCard;
+  const label = badge === undefined ? temple.tag : badge;
   return (
     <Link
       href={ROUTES.temple(temple.id)}
-      aria-label={`${temple.name}, ${temple.deity} ${temple.tag} temple in ${temple.city}, ${temple.state} — view full details`}
+      aria-label={format(labels.ariaLabel, temple)}
       className="group block h-full overflow-hidden rounded-2xl border border-border/60 bg-card shadow-soft transition-smooth hover:-translate-y-1 hover:shadow-card"
     >
       <div className="relative aspect-[4/3] overflow-hidden">
         <Image
           src={temple.image}
-          alt={`${temple.name} — ${temple.deity} temple in ${temple.city}, ${temple.state}`}
+          alt={format(labels.imageAlt, temple)}
           fill
           sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
           className="object-cover transition-smooth duration-700 group-hover:scale-105"
         />
         {label && (
-          <div className="absolute left-3 top-3 rounded-full bg-card/95 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-primary backdrop-blur">
+          <div className="absolute start-3 top-3 rounded-full bg-card/95 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-primary backdrop-blur">
             {label}
           </div>
         )}
@@ -45,10 +48,10 @@ export default function TempleCard({ temple, badge, showExplore = true, compact 
             <span className="text-sm text-foreground/70">{temple.deity}</span>
             {showExplore && (
               <span
-                className="inline-flex items-center gap-1 text-sm font-medium text-primary transition-smooth group-hover:translate-x-1"
+                className="inline-flex items-center gap-1 text-sm font-medium text-primary transition-smooth group-hover:translate-x-1 rtl:group-hover:-translate-x-1"
                 aria-hidden="true"
               >
-                Explore <ArrowRight className="h-3.5 w-3.5" />
+                {labels.explore} <ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" />
               </span>
             )}
           </div>

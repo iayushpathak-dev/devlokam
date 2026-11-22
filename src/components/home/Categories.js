@@ -1,13 +1,21 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import SectionHeader from "@/components/ui/SectionHeader";
+import { countTemples, formatCount, getUi } from "@/lib/content";
 
-export default function Categories({ section }) {
+export default async function Categories({ section }) {
+  const ui = await getUi();
+  const items = await Promise.all(
+    section.items.map(async (item) => ({
+      ...item,
+      count: item.match ? formatCount(await countTemples(item.match)) : item.count,
+    })),
+  );
   return (
     <section id={section.id} className="bg-background py-20">
       <div className="container">
         <SectionHeader eyebrow={section.eyebrow} title={section.title} subtitle={section.subtitle} />
         <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-6">
-          {section.items.map((item) => (
+          {items.map((item) => (
             <Link
               key={item.name}
               href={item.href}
@@ -21,7 +29,7 @@ export default function Categories({ section }) {
                   {item.icon}
                 </div>
                 <h3 className="font-display text-lg font-semibold leading-tight text-foreground">{item.name}</h3>
-                <p className="mt-1 text-xs text-muted-foreground">{item.count} temples</p>
+                <p className="mt-1 text-xs text-muted-foreground">{item.count} {ui.categories.countSuffix}</p>
               </div>
             </Link>
           ))}

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Char Dham Yatra",
+    "slug": "char-dham",
+    "description": "Pilgrimage to Yamunotri, Gangotri, Kedarnath and Badrinath in the Himalayas.",
+    "duration": "10–12 days",
+    "icon": "Mountain",
+    "image": "/images/temples/kedarnath.jpg",
+    "stops": [
+      "Yamunotri",
+      "Gangotri",
+      "Kedarnath",
+      "Badrinath"
+    ],
+    "temples": [
+      "Kedarnath Dham"
+    ]
+  },
+  {
+    "name": "Jyotirlinga Yatra",
+    "slug": "jyotirlinga",
+    "description": "The 12 sacred shrines of Lord Shiva spanning the length and breadth of Bharat.",
+    "duration": "20–25 days",
+    "icon": "Flame",
+    "image": "/images/temples/somnath.jpg",
+    "stops": [
+      "Somnath",
+      "Mallikarjuna",
+      "Mahakaleshwar",
+      "Omkareshwar",
+      "+8 more"
+    ],
+    "temples": [
+      "Somnath Temple",
+      "Kashi Vishwanath"
+    ]
+  }
+]

@@ -1,0 +1,475 @@
+{
+  "dataDir": "data",
+  "maxUploadMb": 8,
+  "types": {
+    "temples": {
+      "file": "temples.json",
+      "key": "id",
+      "keyColumn": "slug",
+      "nameColumn": "name",
+      "defaults": {
+        "image": "/images/hero-temple.jpg",
+        "tag": "Temple"
+      },
+      "tableColumns": [
+        {
+          "path": "name",
+          "label": "Name"
+        },
+        {
+          "path": "deity",
+          "label": "Deity"
+        },
+        {
+          "path": "city",
+          "label": "City"
+        },
+        {
+          "path": "state",
+          "label": "State"
+        },
+        {
+          "path": "tag",
+          "label": "Category",
+          "badge": true
+        },
+        {
+          "path": "details.timings.darshan",
+          "label": "Timings"
+        }
+      ],
+      "filters": [
+        {
+          "path": "deity",
+          "label": "Deity",
+          "all": "All Deities"
+        },
+        {
+          "path": "state",
+          "label": "State",
+          "all": "All States"
+        },
+        {
+          "path": "tag",
+          "label": "Category",
+          "all": "All Categories"
+        }
+      ],
+      "columns": [
+        {
+          "csv": "name",
+          "path": "name",
+          "required": true
+        },
+        {
+          "csv": "slug",
+          "path": "id"
+        },
+        {
+          "csv": "deity",
+          "path": "deity"
+        },
+        {
+          "csv": "state",
+          "path": "state"
+        },
+        {
+          "csv": "city",
+          "path": "city"
+        },
+        {
+          "csv": "category",
+          "path": "tag"
+        },
+        {
+          "csv": "images",
+          "path": "image",
+          "type": "first"
+        },
+        {
+          "csv": "featured",
+          "path": "featured",
+          "type": "boolean"
+        },
+        {
+          "csv": "images",
+          "path": "details.gallery",
+          "type": "list"
+        },
+        {
+          "csv": "description",
+          "path": "details.description"
+        },
+        {
+          "csv": "history",
+          "path": "details.history"
+        },
+        {
+          "csv": "significance",
+          "path": "details.significance"
+        },
+        {
+          "csv": "legend",
+          "path": "details.legend"
+        },
+        {
+          "csv": "architecture",
+          "path": "details.architecture"
+        },
+        {
+          "csv": "established",
+          "path": "details.established"
+        },
+        {
+          "csv": "address",
+          "path": "details.address"
+        },
+        {
+          "csv": "latitude",
+          "path": "details.coordinates.lat",
+          "type": "number"
+        },
+        {
+          "csv": "longitude",
+          "path": "details.coordinates.lng",
+          "type": "number"
+        },
+        {
+          "csv": "timings",
+          "path": "details.timings.darshan"
+        },
+        {
+          "csv": "aarti_schedule",
+          "path": "details.timings.aarti",
+          "type": "list"
+        },
+        {
+          "csv": "festivals",
+          "path": "details.festivals",
+          "type": "list"
+        },
+        {
+          "csv": "rituals",
+          "path": "details.rituals",
+          "type": "list"
+        },
+        {
+          "csv": "facilities",
+          "path": "details.facilities",
+          "type": "list"
+        },
+        {
+          "csv": "local_cuisine",
+          "path": "details.localCuisine",
+          "type": "list"
+        },
+        {
+          "csv": "languages",
+          "path": "details.languages",
+          "type": "list"
+        },
+        {
+          "csv": "entry_fee",
+          "path": "details.entryFee"
+        },
+        {
+          "csv": "dress_code",
+          "path": "details.dressCode"
+        },
+        {
+          "csv": "best_time_to_visit",
+          "path": "details.bestTimeToVisit"
+        },
+        {
+          "csv": "nearest_airport",
+          "path": "details.nearestAirport"
+        },
+        {
+          "csv": "nearest_railway",
+          "path": "details.nearestRailway"
+        },
+        {
+          "csv": "how_to_reach",
+          "path": "details.howToReach"
+        },
+        {
+          "csv": "visit_duration",
+          "path": "details.estimatedVisitDuration"
+        },
+        {
+          "csv": "crowd_info",
+          "path": "details.crowdInfo"
+        },
+        {
+          "csv": "photography_policy",
+          "path": "details.photographyPolicy"
+        },
+        {
+          "csv": "accessibility",
+          "path": "details.accessibility"
+        },
+        {
+          "csv": "parking",
+          "path": "details.parking"
+        },
+        {
+          "csv": "prasad_info",
+          "path": "details.prasadInfo"
+        },
+        {
+          "csv": "administration",
+          "path": "details.administration"
+        },
+        {
+          "csv": "donation_info",
+          "path": "details.donationInfo"
+        },
+        {
+          "csv": "website",
+          "path": "details.contact.website"
+        },
+        {
+          "csv": "phone",
+          "path": "details.contact.phone"
+        }
+      ],
+      "sample": "name,slug,deity,state,city,category,featured,images,description,history,significance,architecture,established,latitude,longitude,timings,aarti_schedule,festivals,dress_code,best_time_to_visit\nSomnath Temple,somnath,Lord Shiva,Gujarat,Veraval,Jyotirlinga,yes,/images/temples/somnath.jpg,First among 12 Jyotirlingas,Ancient temple rebuilt multiple times,First Jyotirlinga,Chalukya style,Ancient,20.888,70.401,6:00 AM – 10:00 PM,Mangal Aarti 7:00 AM|Madhya Aarti 12:00 PM|Sandhya Aarti 7:00 PM,Maha Shivaratri|Shravan Maas,Traditional wear,October to March\n"
+    },
+    "cities": {
+      "file": "cities.json",
+      "key": "slug",
+      "keyColumn": "slug",
+      "nameColumn": "name",
+      "tableColumns": [
+        {
+          "path": "name",
+          "label": "Name"
+        },
+        {
+          "path": "state",
+          "label": "State"
+        },
+        {
+          "path": "description",
+          "label": "Description"
+        }
+      ],
+      "filters": [
+        {
+          "path": "state",
+          "label": "State",
+          "all": "All States"
+        }
+      ],
+      "columns": [
+        {
+          "csv": "name",
+          "path": "name",
+          "required": true
+        },
+        {
+          "csv": "slug",
+          "path": "slug"
+        },
+        {
+          "csv": "state",
+          "path": "state"
+        },
+        {
+          "csv": "description",
+          "path": "description"
+        }
+      ],
+      "sample": "name,slug,state,description\nVaranasi,varanasi,Uttar Pradesh,Spiritual capital of India\nRameswaram,rameswaram,Tamil Nadu,Gateway to salvation\n"
+    },
+    "states": {
+      "file": "states.json",
+      "key": "slug",
+      "keyColumn": "slug",
+      "nameColumn": "name",
+      "tableColumns": [
+        {
+          "path": "name",
+          "label": "Name"
+        },
+        {
+          "path": "cities",
+          "label": "Cities"
+        }
+      ],
+      "filters": [],
+      "columns": [
+        {
+          "csv": "name",
+          "path": "name",
+          "required": true
+        },
+        {
+          "csv": "slug",
+          "path": "slug"
+        },
+        {
+          "csv": "cities",
+          "path": "cities",
+          "type": "list"
+        }
+      ],
+      "sample": "name,slug,cities\nTamil Nadu,tamil-nadu,Madurai|Rameswaram|Chennai|Thanjavur\nUttarakhand,uttarakhand,Kedarnath|Badrinath|Haridwar|Rishikesh\n"
+    },
+    "deities": {
+      "file": "deities.json",
+      "key": "slug",
+      "keyColumn": "slug",
+      "nameColumn": "name",
+      "tableColumns": [
+        {
+          "path": "name",
+          "label": "Name"
+        },
+        {
+          "path": "description",
+          "label": "Description"
+        }
+      ],
+      "filters": [],
+      "columns": [
+        {
+          "csv": "name",
+          "path": "name",
+          "required": true
+        },
+        {
+          "csv": "slug",
+          "path": "slug"
+        },
+        {
+          "csv": "description",
+          "path": "description"
+        }
+      ],
+      "sample": "name,slug,description\nShiva,shiva,Supreme destroyer and transformer\nVishnu,vishnu,Supreme preserver\n"
+    },
+    "festivals": {
+      "file": "festivals.json",
+      "key": "slug",
+      "keyColumn": "slug",
+      "nameColumn": "name",
+      "tableColumns": [
+        {
+          "path": "name",
+          "label": "Name"
+        },
+        {
+          "path": "month",
+          "label": "Month"
+        },
+        {
+          "path": "temples",
+          "label": "Temples"
+        }
+      ],
+      "filters": [],
+      "columns": [
+        {
+          "csv": "name",
+          "path": "name",
+          "required": true
+        },
+        {
+          "csv": "slug",
+          "path": "slug"
+        },
+        {
+          "csv": "month",
+          "path": "month"
+        },
+        {
+          "csv": "description",
+          "path": "description"
+        },
+        {
+          "csv": "temples",
+          "path": "temples",
+          "type": "list"
+        },
+        {
+          "csv": "image",
+          "path": "image"
+        }
+      ],
+      "sample": "name,slug,month,description,image,temples\nMaha Shivaratri,maha-shivaratri,February-March,Great night of Shiva,/images/festivals/shivratri.jpg,Kashi Vishwanath|Somnath Temple|Kedarnath Dham\n"
+    },
+    "routes": {
+      "file": "routes.json",
+      "key": "slug",
+      "keyColumn": "slug",
+      "nameColumn": "name",
+      "tableColumns": [
+        {
+          "path": "name",
+          "label": "Name"
+        },
+        {
+          "path": "duration",
+          "label": "Duration"
+        },
+        {
+          "path": "distance",
+          "label": "Distance"
+        },
+        {
+          "path": "temples",
+          "label": "Temples"
+        }
+      ],
+      "filters": [],
+      "columns": [
+        {
+          "csv": "name",
+          "path": "name",
+          "required": true
+        },
+        {
+          "csv": "slug",
+          "path": "slug"
+        },
+        {
+          "csv": "description",
+          "path": "description"
+        },
+        {
+          "csv": "states",
+          "path": "states",
+          "type": "list"
+        },
+        {
+          "csv": "duration",
+          "path": "duration"
+        },
+        {
+          "csv": "distance",
+          "path": "distance"
+        },
+        {
+          "csv": "temples",
+          "path": "temples",
+          "type": "list"
+        },
+        {
+          "csv": "stops",
+          "path": "stops",
+          "type": "list"
+        },
+        {
+          "csv": "image",
+          "path": "image"
+        },
+        {
+          "csv": "icon",
+          "path": "icon"
+        }
+      ],
+      "sample": "name,slug,description,states,duration,distance,stops,temples,image,icon\nChar Dham Yatra,char-dham,Four sacred abodes,Uttarakhand,10–12 days,1500 km,Yamunotri|Gangotri|Kedarnath|Badrinath,Kedarnath Dham,/images/temples/kedarnath.jpg,Mountain\n"
+    }
+  }
+}

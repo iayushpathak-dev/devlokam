@@ -1,0 +1,24 @@
+{
+  "language": {
+    "label": "भाषा",
+    "selectLabel": "भाषा चुनें"
+  },
+  "nav": {
+    "mainLabel": "मुख्य",
+    "mobileLabel": "मोबाइल",
+    "searchLabel": "खोजें",
+    "menuLabel": "मेनू"
+  },
+  "footer": {
+    "socialLabel": "सोशल मीडिया लिंक",
+    "legalLabel": "कानूनी"
+  },
+  "templeCard": {
+    "explore": "देखें",
+    "ariaLabel": "{name}, {city}, {state} में {deity} का {tag} मंदिर — पूरी जानकारी देखें",
+    "imageAlt": "{name} — {city}, {state} में {deity} का मंदिर"
+  },
+  "categories": {
+    "countSuffix": "मंदिर"
+  }
+}

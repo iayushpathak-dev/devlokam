@@ -1,10 +1,11 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { ArrowLeft, Calendar, ChevronRight, Clock, MapPin, Sparkles } from "lucide-react";
 import Button from "@/components/ui/Button";
 import TempleCard from "@/components/temples/TempleCard";
 import { QuickInfoList, TempleMainSections } from "./TempleSections";
 import { getRelatedTemples, getTemplePage } from "@/lib/content";
+import { format } from "@/lib/merge";
 
 function Card({ title, icon, children }) {
   return (
@@ -18,11 +19,11 @@ function Card({ title, icon, children }) {
   );
 }
 
-export default function TempleDetail({ temple }) {
-  const page = getTemplePage();
+export default async function TempleDetail({ temple }) {
+  const page = await getTemplePage();
   const d = temple.details ?? {};
-  const related = getRelatedTemples(temple, page.related);
-  const fill = (s) => s.replace("{tag}", temple.tag).replace("{state}", temple.state);
+  const related = await getRelatedTemples(temple, page.related);
+  const fill = (s) => format(s, temple);
 
   return (
     <main className="flex-1">
@@ -33,17 +34,17 @@ export default function TempleDetail({ temple }) {
           <div className="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-background/30" />
           <div className="container relative flex h-full flex-col justify-end pb-12">
             <Button href="/" variant="ghost" size="sm" className="mb-6 self-start bg-card/40 backdrop-blur">
-              <ArrowLeft className="mr-1 h-4 w-4" /> {page.backLabel}
+              <ArrowLeft className="me-1 h-4 w-4 rtl:rotate-180" /> {page.backLabel}
             </Button>
-            <nav aria-label="Breadcrumb" className="mb-3 flex items-center gap-1.5 text-xs text-muted-foreground">
+            <nav aria-label={page.breadcrumb.label} className="mb-3 flex items-center gap-1.5 text-xs text-muted-foreground">
               <Link href="/" className="hover:text-primary">
                 {page.breadcrumb.home}
               </Link>
-              <ChevronRight className="h-3 w-3" aria-hidden="true" />
+              <ChevronRight className="h-3 w-3 rtl:rotate-180" aria-hidden="true" />
               <Link href="/search" className="hover:text-primary">
                 {page.breadcrumb.temples}
               </Link>
-              <ChevronRight className="h-3 w-3" aria-hidden="true" />
+              <ChevronRight className="h-3 w-3 rtl:rotate-180" aria-hidden="true" />
               <span className="text-foreground">{temple.name}</span>
             </nav>
             <span className="mb-3 self-start rounded-full bg-secondary px-2.5 py-0.5 text-xs font-semibold text-secondary-foreground">
@@ -81,7 +82,7 @@ export default function TempleDetail({ temple }) {
                 href={`https://www.google.com/maps/dir/?api=1&destination=${d.coordinates.lat},${d.coordinates.lng}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`Get directions to ${temple.name}`}
+                aria-label={format(page.directionsAria, temple)}
                 className="mt-6 w-full"
               >
                 <MapPin className="mr-2 h-4 w-4" /> {page.quickInfo.directionsLabel}

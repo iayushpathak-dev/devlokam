@@ -1,0 +1,84 @@
+{
+  "seo": {
+    "title": "Search Temples in India — Devlokam",
+    "description": "Search 5,000+ Hindu temples across India by name, city, state or deity. Find Jyotirlingas, Char Dham, Shakti Peeths and more on Devlokam."
+  },
+  "heading": "Search Temples",
+  "pageSize": 12,
+  "backLabel": "Back to home",
+  "filtersLabel": "Filters:",
+  "filterNames": {
+    "q": "Query",
+    "state": "State",
+    "city": "City",
+    "deity": "Deity",
+    "festival": "Festival",
+    "route": "Route"
+  },
+  "resultOne": "result",
+  "resultMany": "results",
+  "showing": "Showing {from}–{to} (Page {page} of {total})",
+  "pageSuffix": "— Page {page}",
+  "previous": "Previous",
+  "next": "Next",
+  "paginationLabel": "Search results pagination",
+  "metaTitle": "{heading} | Devlokam",
+  "headingParts": {
+    "q": "\"{value}\"",
+    "deity": "{value} temples",
+    "city": "temples in {value}",
+    "state": "temples in {value}",
+    "festival": "{value} temples",
+    "route": "{value}"
+  },
+  "descriptionParts": {
+    "q": "matching \"{value}\"",
+    "deity": "dedicated to {value}",
+    "city": "in {value}",
+    "state": "across {value}",
+    "festival": "celebrating {value}",
+    "route": "on the {value} route"
+  },
+  "descriptionTemplate": "Search Hindu temples {parts} on Devlokam, India's temple discovery portal.",
+  "empty": {
+    "title": "No temples found",
+    "text": "Try a different search term or browse popular temples.",
+    "cta": {
+      "label": "Browse popular temples",
+      "href": "/#popular"
+    }
+  },
+  "searchBar": {
+    "placeholder": "Search temples, cities, or deities...",
+    "statePlaceholder": "State",
+    "submitLabel": "Search",
+    "statesLabel": "States",
+    "stateFilterLabel": "Filter by state",
+    "kinds": {
+      "temple": "Temple",
+      "guide": "Pilgrimage",
+      "state": "State",
+      "deity": "Deity"
+    },
+    "noMatches": "No matches. Press Enter to search anyway.",
+    "seeAll": "See all results for"
+  },
+  "queries": {
+    "shiva": {
+      "title": "Famous Shiva Temples in India — Jyotirlingas & Sacred Shrines",
+      "description": "Browse the most revered Lord Shiva temples in India including Jyotirlingas, Panch Kedar and ancient shrines. Locations, timings and history."
+    },
+    "vishnu": {
+      "title": "Famous Vishnu Temples in India — Tirupati, Badrinath & More",
+      "description": "Discover top Lord Vishnu temples across India — Tirupati, Badrinath, Jagannath Puri and more. Darshan guide, timings and history."
+    },
+    "tirupati": {
+      "title": "Tirupati Balaji Temple — Darshan, Timings & Travel Guide",
+      "description": "Complete guide to Tirupati Balaji (Sri Venkateswara) temple — darshan booking, sevas, timings, accommodation and how to reach Tirumala."
+    },
+    "varanasi": {
+      "title": "Temples in Varanasi (Kashi) — Kashi Vishwanath & Sacred Shrines",
+      "description": "Explore the temples of Varanasi including Kashi Vishwanath Jyotirlinga, Sankat Mochan, Annapurna and other sacred shrines on the Ganges."
+    }
+  }
+}

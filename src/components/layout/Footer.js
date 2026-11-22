@@ -1,10 +1,31 @@
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import Logo from "./Logo";
 import Icon from "@/components/ui/Icon";
 import { ROUTES } from "@/lib/routes";
+import { getStates } from "@/lib/content";
+import { format } from "@/lib/merge";
 
-export default function Footer({ site }) {
+// A column with "source": "states" is built from the data: the states with the
+// most temples, labelled with "labelTemplate".
+async function resolveColumns(columns) {
+  if (!columns.some((c) => c.source === "states")) return columns;
+  const states = (await getStates()).filter((s) => s.count > 0).sort((a, b) => b.count - a.count);
+  return columns.map((col) =>
+    col.source === "states"
+      ? {
+          ...col,
+          links: states.slice(0, col.limit ?? 6).map((s) => ({
+            label: format(col.labelTemplate, { name: s.name }),
+            href: `/search?state=${encodeURIComponent(s.nameEn)}`,
+          })),
+        }
+      : col,
+  );
+}
+
+export default async function Footer({ site, ui }) {
   const f = site.footer;
+  const columns = await resolveColumns(f.columns);
   return (
     <footer className="bg-maroon text-maroon-foreground">
       <div className="container py-16">
@@ -14,7 +35,7 @@ export default function Footer({ site }) {
               <Logo site={site} variant="dark" />
             </div>
             <p className="mb-6 text-sm leading-relaxed text-maroon-foreground/75">{f.description}</p>
-            <ul className="flex gap-3" aria-label="Social media links">
+            <ul className="flex gap-3" aria-label={ui.footer.socialLabel}>
               {f.socials.map((s) => (
                 <li key={s.label}>
                   <a
@@ -30,7 +51,7 @@ export default function Footer({ site }) {
             </ul>
           </div>
 
-          {f.columns.map((col) => (
+          {columns.map((col) => (
             <nav key={col.title} aria-label={col.title}>
               <h4 className="mb-4 font-display text-lg font-semibold text-gold-light">{col.title}</h4>
               <ul className="space-y-2.5">
@@ -69,7 +90,7 @@ export default function Footer({ site }) {
 
         <div className="flex flex-col items-center justify-between gap-3 text-xs text-maroon-foreground/60 md:flex-row">
           <p>{f.copyright}</p>
-          <nav aria-label="Legal">
+          <nav aria-label={ui.footer.legalLabel}>
             <ul className="flex gap-5">
               {f.legalLinks.map((link) => (
                 <li key={link.label}>

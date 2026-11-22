@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/ui/Link";
 import { ArrowRight, Clock } from "lucide-react";
 import SectionHeader from "@/components/ui/SectionHeader";
 
